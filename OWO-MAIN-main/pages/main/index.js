@@ -3,7 +3,7 @@
    ========================================================================== */
 const STORAGE_KEY = 'MY_BEAUTY_DATA_V3';
 const USERS_KEY = 'MY_BEAUTY_USERS_V1';
-const BACKEND_URL = 'https://noverdue-app.onrender.com';
+const BACKEND_URL = 'https://noverdue-api.onrender.com';
 const BADGE_CATALOG = [
   // 1. Collection 收藏成就 (4枚)
   { id: 'col_1', category: 'Collection', rarity: 'Common', icon: '✦', name: '初入美妝', desc: '收藏第 1 件美妝商品', story: '每一座頂級美妝博物館，都始於第一件心動單品。', target: 1, metric: 'total' },
